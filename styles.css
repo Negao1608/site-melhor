@@ -2,19 +2,21 @@
 @import url('https://fonts.googleapis.com/css2?family=Lemon&display=swap');
 
 :root {
-    --laranja-claro: #FF862A;
+    --laranja-claro: #0b0303;
     --alto-contraste-fundo: #000000;
-    --alto-contraste-texto: #ffffff;
-    --alto-contraste-link: #ffd700;
+    --alto-contraste-texto: #f1e7e7;
+    --alto-contraste-link: #24200c;
 }
 
 body {
+    background-image:"img/.jpg";
+    background-color: #c10303;
     font-size: 1rem;
     font-family: 'Montserrat';
 }
 
 header {
-    background-color: #ffffff;
+    background-color: #000000;
 }
 
 
@@ -24,14 +26,13 @@ section {
 
 
 .nav-link {
-    color: #CB6D43;
+    color: #a30505;
     font-weight: 600;
 }
 
+
 .inicio-fundo {
-    /* aula 3 */
-    background-image: url('img/4965007.jpg');
-    /* Substitua pelo caminho da sua imagem */
+    background-image: "img/images(7).jpg";
     background-size: cover;
     background-position: right;
     border-radius: 80px;
